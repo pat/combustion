@@ -18,3 +18,4 @@ gem "rubocop-packaging", "~> 0.5"
 gem "net-smtp" if RUBY_VERSION.to_f > 3.0
 gem "ostruct" if RUBY_VERSION.to_f > 3.4
 gem "stringio" if RUBY_VERSION.to_f > 3.1
+gem "tsort" if RUBY_VERSION.to_f > 4.0
